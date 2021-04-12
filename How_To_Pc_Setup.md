@@ -4,7 +4,7 @@
 
 <手順>
 
-[download zip](https://drive.google.com/file/d/1L2AdgutW1N8yn935UTLLim4eLQNNzQqa/view?usp=sharing)
+[download zip](https://drive.google.com/file/d/1OPc7xgGEuNwYMq8OJGwz_0DzfoF2Sijo/view?usp=sharing)
 
 ↓
 
